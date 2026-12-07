@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Merry Christmas, My Love</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div id="app"></div>
+  <div class="vignette"></div>
+  <div class="shade"></div>
+
+  <div id="loader"><span>For you, with all my love…</span></div>
+
+  <div class="overlay">
+    <h1 id="title">Merry Christmas, My Love</h1>
+    <div class="divider"></div>
+  </div>
+
+  <div id="hint">Turn the tree to find the love letters · Tap an envelope to open it</div>
+  <div id="toast">Your wish for us has been sent ❤</div>
+  <div id="wishes"></div>
+  <div id="letter">
+    <div class="env">
+      <div class="env-back"></div>
+      <div class="paper">
+        <div class="paper-in">
+          <div class="num" id="letterNum"></div>
+          <div class="greet" id="greeting">My Love,</div>
+          <p id="letterText"></p>
+          <div class="sign" id="signature">Forever yours ❤</div>
+        </div>
+      </div>
+      <div class="env-front"></div>
+      <div class="env-flap"></div>
+      <div class="env-seal">❤</div>
+    </div>
+    <button id="closeLetter">Close the letter</button>
+  </div>
+
+  <button id="musicBtn">♪  Play the song</button>
+
+  <script src="messages.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
